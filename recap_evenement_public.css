@@ -1,0 +1,34 @@
+.tribe-events-widget-events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.tribe-events-widget-events-list__event {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+.tribe-events-widget-events-list__event-date-tag {
+    text-align: center;
+    margin-right: 15px;
+}
+.tribe-events-widget-events-list__event-date-tag-daynum {
+    font-size: 2rem;
+    font-weight: bold;
+}
+.tribe-events-widget-events-list__event-date-tag-month {
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+.tribe-events-widget-events-list__event-details h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+.tribe-events-widget-events-list__event-image img {
+    width:126.65px; 
+    height:126.65px;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 0.5rem;
+}

@@ -1,0 +1,15 @@
+table.framadate-style {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+table.framadate-style th, table.framadate-style td {
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 8px;
+  cursor: pointer;
+}
+table.framadate-style td.selected {
+  background-color: #e0ffe0;
+  font-weight: bold;
+}
